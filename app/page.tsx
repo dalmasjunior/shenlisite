@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return <main>
     <section className="hero" aria-labelledby="home-title">
-      <div className="hero-art" aria-hidden="true"><img src={site.hero.image} alt="" fetchPriority="high" /></div>
+      <div className="hero-art" aria-hidden="true"><img src="/images/original/image-1.webp" alt="" fetchPriority="high" /></div>
       <div className="hero-content">
         <div className="hero-overline">Kung Fu Hung Gar · Naturologia</div>
         <div className="hero-brand">Shen Li</div>

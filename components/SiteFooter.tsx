@@ -7,8 +7,8 @@ export function SiteFooter() {
       <div className="wrap">
         <div className="footer-grid">
           <div>
-            <Link href="/" className="brand-lockup" aria-label="Shen Li — início">
-              <span className="brand-seal" aria-hidden="true"><span>力</span></span>
+            <Link href="/" className="brand-lockup footer-brand-lockup" aria-label="Shen Li — início">
+              <img className="footer-original-mark" src={site.originalAssets.brand.src} alt={site.originalAssets.brand.alt} />
               <span className="brand-type"><strong>SHEN LI</strong><small>A força da essência</small></span>
             </Link>
             <p className="footer-brand-copy">Tradição, disciplina e equilíbrio no trabalho de Diego Feng com Kung Fu Hung Gar e Naturologia.</p>

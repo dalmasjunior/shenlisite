@@ -55,7 +55,7 @@ export default function KungFuPage() {
 
     <section id="galeria" className="section-pad light-section"><div className="wrap">
       <div className="eyebrow">Galeria de treinamento</div><h2 className="section-title">Registros da prática, com autorização.</h2>
-      <p className="section-lede">As fotografias publicadas no site original não foram incorporadas nesta demonstração porque a autorização de reutilização ainda precisa ser confirmada. Cada espaço abaixo identifica o tipo de imagem que poderá ser substituída por um registro aprovado.</p>
+      <p className="section-lede">As imagens recuperadas do site original foram incorporadas às seções correspondentes de identidade visual, biografia e Naturologia. Como o conjunto não contém registros identificáveis de treino marcial, estas áreas seguem marcadas para fotografias específicas de prática, formas, eventos e comunidade.</p>
       <div style={{ marginTop: 35 }}><Gallery /></div>
     </div></section>
 

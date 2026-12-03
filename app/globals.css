@@ -34,6 +34,8 @@ img { max-width: 100%; }
 .brand-type { display: grid; line-height: 1.04; }
 .brand-type strong { letter-spacing: .22em; font-family: var(--serif); font-size: 19px; font-weight: 500; }
 .brand-type small { color: #bbb1a1; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; margin-top: 5px; }
+.footer-brand-lockup { align-items: center; }
+.footer-original-mark { width: 76px; height: 76px; object-fit: contain; border: 1px solid rgba(196,162,101,.38); }
 .nav-links { display: flex; align-items: center; gap: clamp(12px,2vw,27px); padding: 0; margin: 0; list-style: none; }
 .desktop-nav > ul { display: flex; align-items: center; gap: clamp(12px,2vw,27px); padding: 0; margin: 0; list-style: none; }
 .nav-links a { color: #ded8cc; font-size: 12px; letter-spacing: .035em; transition: color .2s ease; }
@@ -95,6 +97,9 @@ img { max-width: 100%; }
 .bio-layout { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: clamp(44px,8vw,110px); align-items: start; }
 .bio-copy { position: sticky; top: 115px; }
 .bio-copy p { color: var(--stone); }
+.teacher-portrait { margin: 0 0 32px; }
+.teacher-portrait img { display: block; width: min(100%, 420px); height: auto; border: 1px solid #d8d0c2; }
+.teacher-portrait figcaption { margin-top: 9px; color: var(--stone); font-size: 11px; letter-spacing: .04em; }
 .timeline { position: relative; padding-left: 34px; }
 .timeline::before { content: ""; position: absolute; top: 9px; bottom: 8px; left: 5px; width: 1px; background: #c6bda9; }
 .timeline-item { position: relative; padding: 0 0 30px 15px; }

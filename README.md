@@ -27,9 +27,9 @@ A demonstração mantém `demoMode: true` e `confirmation.publicationIndexing: f
 
 ## Atualizar textos, biografia e imagens
 
-Edite `config/site.ts`. A ilustração do hero está referenciada no caminho gerenciado `site.hero.image`, com texto alternativo/caption que a identifica como arte ilustrativa — não representa Diego, seus mestres, alunos ou locais. Para fotografias, substitua `src: ""` nos itens de `site.kungFu.gallery` por caminho público de arquivo aprovado e atualize o `alt` para descrever fielmente a foto. Coloque os arquivos em `public/images/` e use caminhos como `/images/aula-01.jpg`. Não publique as cinco imagens do Google Sites original sem autorização explícita do titular; as imagens são acessíveis no site fonte, mas não foram copiadas para esta demonstração.
+Edite `config/site.ts`. A ilustração do hero está referenciada no caminho gerenciado `site.hero.image`, com texto alternativo/caption que a identifica como arte ilustrativa — não representa Diego, seus mestres, alunos ou locais. As cinco imagens recuperadas do Google Sites original estão incluídas em `public/images/original/`; a marca Shen Li aparece no rodapé e o retrato de Diego na biografia. As três fotos de contexto permanecem arquivadas localmente, mas não são exibidas na página de Naturologia. A galeria Kung Fu permanece com marcadores porque o conjunto recuperado não contém registros identificáveis de treino, formas, posturas, eventos ou alunos. A autorização para reutilização pública das imagens ainda deve ser confirmada antes da publicação definitiva.
 
-A galeria suporta ampliação por teclado/click quando os `src` forem adicionados. Os cartões vazios são marcadores claros de fotografia autorizada pendente.
+A galeria Kung Fu suporta ampliação por teclado/click quando fotografias de treino apropriadas forem aprovadas e os `src` forem adicionados. Os cartões vazios identificam claramente esses registros marciais específicos como pendentes.
 
 ## Atualizar preços e habilitar serviços
 

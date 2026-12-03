@@ -26,6 +26,10 @@ export const site = {
     image: "/manus-storage/public/async-images/reWkcvnLhQ60TCkJB8ZeGl/image-1.webp",
     imageAlt: "Ilustração artística em tinta de montanhas chinesas e uma silhueta marcial simbólica; não representa o professor nem a escola.",
   },
+  originalAssets: {
+    brand: { src: "/images/original/original-01.png", alt: "Marca Shen Li original em vermelho, com dragão ilustrado, caracteres chineses e a assinatura A força da essência." },
+    portrait: { src: "/images/original/original-05.png", alt: "Retrato de Diego Feng com os braços cruzados diante de um fundo vermelho com motivos orientais." },
+  },
   bio: {
     introduction: "Sou Diego Feng, naturólogo formado pela UNISUL em 2014. Pratico Kung Fu Hung Gar desde 2004 e me tornei professor em 2016, ensinando com base nos princípios da família Lam.",
     story: "Desde jovem, o cuidado natural praticado em família despertou meu interesse por abordagens que consideram a individualidade. O encontro com o Kung Fu acrescentou disciplina e equilíbrio à minha trajetória e contribuiu para minha escolha pela Naturologia.",

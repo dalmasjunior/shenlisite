@@ -57,6 +57,10 @@ export default function HomePage() {
           <Link className="btn btn-outline" href="/contato">Fale com Diego <MoveUpRight size={14} /></Link>
         </Reveal>
         <div>
+          <figure className="teacher-portrait">
+            <img src={site.originalAssets.portrait.src} alt={site.originalAssets.portrait.alt} loading="lazy" />
+            <figcaption>Diego Feng · professor de Kung Fu Hung Gar e naturólogo</figcaption>
+          </figure>
           <div className="eyebrow">Percurso profissional</div>
           <div className="timeline" style={{ marginTop: 26 }}>
             {site.bio.education.map((item) => <Reveal key={item.year} className="timeline-item"><time>{item.year}</time><p>{item.label}</p></Reveal>)}
